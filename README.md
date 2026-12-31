@@ -79,5 +79,5 @@ YOLO("models/best.pt").train(data="my_products/data.yaml", epochs=60, imgsz=640)
 
 - Dataset: [5K Groceries Dataset](https://github.com/aleksandar-aleksandrov/groceries-object-detection-dataset), based on the
   [Freiburg Groceries Dataset](https://github.com/PhilJd/freiburg_groceries_dataset) (Jund et al., 2016). The dataset page does not state a licence, so ask the authors before any commercial use.
-- Starting idea: [Smart Retail Shelf Monitoring with YOLOv8](https://github.com/Sara12-2/Smart_Retail_Shelf_Monitoring_with_YOLOv8) by Sara Manzoor (MIT licence).
+- Starting idea: [Smart Retail Shelf Monitoring with YOLOv8](https://github.com/Sara12-2/Smart_Retail_Shelf_Monitoring_with_YOLOv8)
 - Model: [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) (AGPL-3.0 licence).
